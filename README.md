@@ -70,6 +70,8 @@ A task management application developed using Laravel 13, featuring authenticati
 
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=FeroIndo002&layout=compact&theme=tokyonight&hide_border=true)
 
+![GitHub Streak](https://streak-stats.demolab.com?user=FeroIndo002&theme=tokyonight&hide_border=true)
+
 ---
 
 ## 📚 Currently Learning
